@@ -97,5 +97,5 @@ jobs:
       - uses: actions/upload-pages-artifact@v4
         with:
           path: build/docs
-      - uses: actions/deploy-pages@v4
+      - uses: actions/deploy-pages@v5
         id: deploy-pages
