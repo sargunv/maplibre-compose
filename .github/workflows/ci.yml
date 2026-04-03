@@ -77,7 +77,7 @@ jobs:
         with:
           fetch-depth: 0
       - uses: ./.github/actions/setup-gradle
-      - uses: futureware-tech/simulator-action@v4
+      - uses: futureware-tech/simulator-action@v5
         id: setup-simulator
         with:
           os: iOS
